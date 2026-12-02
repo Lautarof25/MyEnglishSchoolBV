@@ -1433,11 +1433,11 @@ body.menu-open {
 
 /* Base positions (Desktop) */
 .services-owl {
-  top: 15px;
+  top: -10px;
 }
 
 .about-owl {
-  top: 15px;
+  top: -10px;
 }
 
 .promos-owl {
@@ -1450,11 +1450,11 @@ body.menu-open {
 
 @media (max-width: 768px) {
   .services-owl {
-    top: -20px;
+    top: -40px;
   }
 
   .about-owl {
-    top: -20px;
+    top: -40px;
   }
 
   .promos-owl {
